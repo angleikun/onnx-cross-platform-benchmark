@@ -1,0 +1,17 @@
+# Python 虚拟环境
+venv/
+__pycache__/
+*.pyc
+
+# 模型文件（从主项目 metal-defect-detection 复用，不重复存储）
+*.onnx
+*.pt
+
+# 测试图（NEU-DET 数据集，避免 license 问题）
+test_image.jpg
+*.jpg
+*.png
+
+# 临时输出
+*.log
+*.tmp
